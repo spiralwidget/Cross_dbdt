@@ -1,0 +1,10 @@
+Data Path: ./datasets/Target.csv
+Data Split: [0.7, 0.1, 0.2]
+Input Length:120   Output Length:30
+Inverse to original scale: True
+
+MAE:2406.54833984375
+MSE:235570112.0
+RMSE:10476.1171875
+MAPE:nan
+MSPE:nan
